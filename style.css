@@ -1,7 +1,7 @@
 
 body {
     background-color: #741313;
-    margin: 30px;
+   
     
 }
 
@@ -18,20 +18,22 @@ header h1 {
 
 main {
     display: grid;
-    grid-template-columns: 30% 65%;
-    gap: 20px;
-    align-items: start;
+    grid-template-columns: 35% 64%;
+    gap: 10px;
+    align-items: stretch;
+    justify-items: stretch;
 }
 
 .recept-info {
     background-color: #B88A8A;
     padding: 5px;
+    font-size: 20px;
     text-align: center;
 }
 
 .recept-info img {
     width: 100%;
-    height: 200px;
+    height: 150px;
     object-fit: cover;
 }
 
@@ -48,6 +50,7 @@ main {
     width: 100%;
     min-width: 0;
     box-sizing: border-box;
+    font-size: 20px;
 }
 
 .lankar {
@@ -68,17 +71,23 @@ main {
 
 .bild-ingredienser img {
     width: 100%;
-    height: 295px;
+    height: 250px;
     object-fit: cover;
 }
 
 
 .instruktioner {
-    grid-column: 1 / 3;
-    background-color: #F9DCE9;
     
-    margin: 0 15%;
-    padding: 10px;
+    background-color: #F9DCE9;
+    font-size: 20px;
+    
+}
+
+.sista_bilden img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
 }
 
 footer {
