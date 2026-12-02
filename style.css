@@ -1,7 +1,8 @@
+
 body {
     background-color: #741313;
     margin: 30px;
-    padding: 5px;
+    padding: 10px;
 }
 
 header h1 {
@@ -12,7 +13,7 @@ header h1 {
     margin: 20px auto;
     width: 75%;
     text-align: center;
-    padding: 5px;
+    padding: 15px;
 }
 
 main {
@@ -39,30 +40,26 @@ main {
     justify-content: space-between;
 }
 
+
 .ingredienser {
     display: grid;
     grid-template-columns: 1fr 1fr;
     background-color: #CE8989;
-}
-
-.lista {
-    padding: 10px;
-}
-
-.lista h2,
-.bild-ingredienser h2 {
-    text-align: center;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
 }
 
 .bild-ingredienser {
     background-color: #E8CACA;
     text-align: center;
     padding: 10px;
+    min-width: 0;
 }
 
 .bild-ingredienser img {
     width: 100%;
-    height: 190px;
+    height: 170px;
     object-fit: cover;
 }
 
@@ -74,10 +71,6 @@ main {
     margin: 0 15%;
     padding: 10px;
 }
-
-
-
-
 
 footer {
     background-color: #D9D9D9;
